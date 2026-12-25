@@ -1,0 +1,16 @@
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+
+# Personal payment QR and user-uploaded profile photos
+/assets/payments/esewa_qr.png
+/assets/profile/*
+!/assets/profile/default-avatar.svg
+
+# Local archives and editor/OS files
+*.zip
+.DS_Store
+Thumbs.db
+/.vscode/
+/.idea/
